@@ -114,8 +114,6 @@ Through this project, I gained practical experience in:
 
 This project was completed as the practical exercise for **Module 07 – Advanced Power BI Features** in my Power BI learning journey.
 
-**Next Module:** Module 08 – Publishing and Sharing.
-
 ---
 
 *This project was developed for educational and practical learning purposes. The dataset and business scenario are fictional.*
